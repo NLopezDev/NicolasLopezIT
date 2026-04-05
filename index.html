@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicolas Lopez — Analista de Sistemas & IT Automation</title>
+  <meta name="description"
+    content="Analista de Sistemas con +5 años de experiencia en Soporte IT L2/L3 y automatización con Python. Buenos Aires, Argentina." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts: Syne + DM Mono + Outfit -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand mono" href="#hero">
+        <span class="accent">&gt;</span> NLopez<span class="cursor-blink">_</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-grid-3x3-gap"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificaciones">Certs</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════ -->
+  <section id="hero" class="hero-section d-flex align-items-center">
+    <!-- Grid de fondo decorativo -->
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <!-- Orbs de luz -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-8">
+
+          <!-- Badge de disponibilidad -->
+          <div class="availability-badge mb-4" data-aos="fade-right" data-aos-delay="100">
+            <span class="dot-pulse"></span>
+            <span class="mono">Disponible para nuevas oportunidades</span>
+          </div>
+
+          <!-- Nombre principal -->
+          <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">
+            Nicolas<br />
+            <span class="name-accent">Lopez</span>
+          </h1>
+
+          <!-- Título con efecto typing -->
+          <div class="hero-title mono mb-4" data-aos="fade-up" data-aos-delay="350">
+            <span class="accent">&gt;&gt;</span>
+            <span id="typing-text"></span>
+            <span class="cursor-blink">|</span>
+          </div>
+
+          <!-- Value Proposition -->
+          <p class="hero-value" data-aos="fade-up" data-aos-delay="450">
+            Infraestructura que no falla. Procesos que se automatizan.<br class="d-none d-md-block" />
+            Problemas que desaparecen.
+          </p>
+
+          <!-- Métricas rápidas -->
+          <div class="hero-metrics d-flex flex-wrap gap-4 mt-5" data-aos="fade-up" data-aos-delay="550">
+            <div class="metric-pill">
+              <span class="metric-num">+5</span>
+              <span class="metric-label">años de experiencia</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-num">98%</span>
+              <span class="metric-label">cumplimiento SLA</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-num">+150</span>
+              <span class="metric-label">usuarios gestionados</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-num">&lt;4h</span>
+              <span class="metric-label">resolución críticos</span>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="mt-5 d-flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="650">
+            <a href="#proyectos" class="btn btn-primary-custom">
+              Ver proyectos <i class="bi bi-arrow-down-right ms-1"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nicolas-lopez-ti/" target="_blank" rel="noopener"
+              class="btn btn-ghost-custom">
+              <i class="bi bi-linkedin me-1"></i> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Decoración lateral derecha -->
+        <div class="col-lg-4 d-none d-lg-flex justify-content-end align-items-center">
+          <div class="hero-terminal" data-aos="fade-left" data-aos-delay="400">
+            <div class="terminal-header">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="mono ms-2 t-title">system_status.py</span>
+            </div>
+            <div class="terminal-body mono">
+              <div class="t-line"><span class="t-comment"># IT Systems Overview</span></div>
+              <div class="t-line"><span class="t-key">uptime</span> = <span class="t-val">"99.9%"</span></div>
+              <div class="t-line"><span class="t-key">sla_compliance</span> = <span class="t-val">"98%"</span></div>
+              <div class="t-line"><span class="t-key">incidents_resolved</span> = <span class="t-num">847</span></div>
+              <div class="t-line"><span class="t-key">automations_built</span> = <span class="t-num">12</span></div>
+              <div class="t-line"><span class="t-key">users_managed</span> = <span class="t-num">150</span></div>
+              <div class="t-line mt-2"><span class="t-comment"># Status</span></div>
+              <div class="t-line"><span class="t-key">status</span> = <span class="t-green-val">"operational"</span>
+              </div>
+              <div class="t-line"><span class="t-key">available</span> = <span class="t-green-val">True</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span class="mono">scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SOBRE MÍ
+  ═══════════════════════════════════════════════ -->
+  <section id="sobre-mi" class="section-padded">
+    <div class="container">
+      <div class="section-label mono mb-2" data-aos="fade-right">01 / Perfil</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="100">Sobre mí</h2>
+
+      <div class="row mt-5 g-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+          <p class="about-lead">
+            Soy Analista de Sistemas con foco en hacer que los sistemas <em>realmente funcionen</em> — y cuando algo se
+            puede automatizar, lo automatizo.
+          </p>
+          <p class="about-body">
+            Mi experiencia principal está en Soporte IT L2/L3, donde gestioné infraestructura crítica para
+            organizaciones de más de 150 usuarios, manteniendo un 98% de cumplimiento de SLA y tiempos de resolución de
+            incidentes críticos por debajo de las 4 horas.
+          </p>
+          <p class="about-body">
+            Paralelamente, desarrollé herramientas de automatización con Python que eliminaron procesos manuales,
+            redujeron errores operativos y liberaron horas de trabajo repetitivo.
+          </p>
+          <p class="about-body">
+            Tengo certificación en Google Workspace Admin, y manejo fluido de entornos Windows Server, Active Directory,
+            Office 365, y redes Ubiquiti/MikroTik.
+          </p>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="about-highlights">
+            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="250">
+              <i class="bi bi-shield-check highlight-icon"></i>
+              <div>
+                <h5>Soporte IT L2/L3</h5>
+                <p>Gestión de incidentes complejos, infraestructura de red y usuarios en entornos corporativos de alta
+                  demanda.</p>
+              </div>
+            </div>
+            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="300">
+              <i class="bi bi-cpu highlight-icon"></i>
+              <div>
+                <h5>Automatización con Python</h5>
+                <p>Eliminación de procesos manuales con scripts, que escalan sin esfuerzo adicional.</p>
+              </div>
+            </div>
+            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="350">
+              <i class="bi bi-cloud-check highlight-icon"></i>
+              <div>
+                <h5>Infraestructura & Cloud</h5>
+                <p>AWS EC2/S3, Google Workspace Admin (certificado), VPS, SSL, y redes físicas y virtuales.</p>
+              </div>
+            </div>
+            <div class="highlight-card" data-aos="zoom-in" data-aos-delay="400">
+              <i class="bi bi-graph-up-arrow highlight-icon"></i>
+              <div>
+                <h5>Enfoque en resultados</h5>
+                <p>Métricas concretas, uptime real, reducción de errores medible. No solo soporte — mejora continua.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       EXPERIENCIA
+  ═══════════════════════════════════════════════ -->
+  <section id="experiencia" class="section-padded section-dark">
+    <div class="container">
+      <div class="section-label mono mb-2" data-aos="fade-right">02 / Trayectoria</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="100">Experiencia</h2>
+
+      <div class="timeline mt-5">
+
+        <!-- Experiencia 1 -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="d-flex flex-wrap justify-content-between align-items-start mb-2">
+              <div>
+                <h4 class="exp-role">IT Systems Analyst & Support L2/L3</h4>
+                <p class="exp-company"><i class="bi bi-building me-1"></i> NB Group — Buenos Aires</p>
+              </div>
+              <span class="exp-period mono">2021 — Presente</span>
+            </div>
+            <div class="exp-achievements">
+              <div class="achievement-row">
+                <span class="ach-tag">SLA 98%</span>
+                <p>Gestión de toda la infraestructura IT para más de 150 usuarios con cumplimiento de SLAs del 98% y
+                  resolución de incidentes críticos en menos de 4 horas.</p>
+              </div>
+              <div class="achievement-row">
+                <span class="ach-tag">Automatización</span>
+                <p>Desarrollo de script de onboarding automático con Python, reduciendo el proceso de alta de contactos
+                  en agenda de Google, de 40 minutos a menos de 10 minutos.</p>
+              </div>
+              <div class="achievement-row">
+                <span class="ach-tag">Infraestructura</span>
+                <p>Implementación y administración de Active Directory, Office 365, VPN corporativa, redes
+                  Ubiquiti/MikroTik y despliegue de VPS con SSL.</p>
+              </div>
+            </div>
+            <div class="exp-stack mt-3">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Active Directory</span>
+              <span class="stack-tag">Office 365</span>
+              <span class="stack-tag">ERP</span>
+              <span class="stack-tag">PowerShell</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experiencia 2 -->
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="d-flex flex-wrap justify-content-between align-items-start mb-2">
+              <div>
+                <h4 class="exp-role">Desarrollador de Herramientas Internas & Freelance</h4>
+                <p class="exp-company"><i class="bi bi-laptop me-1"></i> Proyectos propios & clientes</p>
+              </div>
+              <span class="exp-period mono">2022 — Presente</span>
+            </div>
+            <div class="exp-achievements">
+              <div class="achievement-row">
+                <span class="ach-tag">Desarrollo</span>
+                <p>Construcción de herramientas internas IT: generadores de QR, CRUDs administrativos, dashboards de
+                  monitoreo y scripts de automatización de reportes.</p>
+              </div>
+              <div class="achievement-row">
+                <span class="ach-tag">Scripting</span>
+                <p>Scripts Bash y PowerShell para tareas de mantenimiento, backup automatizado, limpieza de logs y
+                  auditoría de cuentas en Active Directory.</p>
+              </div>
+              <div class="achievement-row">
+                <span class="ach-tag">QA</span>
+                <p>Testing manual de aplicaciones web con enfoque en regresión, flujos críticos y documentación de bugs.
+                </p>
+              </div>
+            </div>
+            <div class="exp-stack mt-3">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">PHP</span>
+              <span class="stack-tag">MySQL</span>
+              <span class="stack-tag">Bash</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════════════ -->
+  <section id="skills" class="section-padded">
+    <div class="container">
+      <div class="section-label mono mb-2" data-aos="fade-right">03 / Tecnologías</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="100">Stack técnico</h2>
+
+      <div class="row mt-5 g-4">
+
+        <!-- Soporte IT -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category">
+            <div class="skill-cat-header">
+              <i class="bi bi-headset skill-cat-icon"></i>
+              <h4>Soporte & Infraestructura</h4>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-item"><i class="bi bi-windows"></i> Windows Server</div>
+              <div class="skill-item"><i class="bi bi-person-badge"></i> Active Directory</div>
+              <div class="skill-item"><i class="bi bi-microsoft"></i> Office 365</div>
+              <div class="skill-item"><i class="bi bi-google"></i> Google Workspace</div>
+              <div class="skill-item"><i class="bi bi-shield-lock"></i> Intune / MDM</div>
+              <div class="skill-item"><i class="bi bi-lock-fill"></i> VPN / SSL</div>
+              <div class="skill-item"><i class="bi bi-diagram-3"></i> DNS / DHCP</div>
+              <div class="skill-item"><i class="bi bi-hdd-network"></i> TCP/IP</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Automatización -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="skill-category">
+            <div class="skill-cat-header">
+              <i class="bi bi-terminal skill-cat-icon"></i>
+              <h4>Automatización & Scripting</h4>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-item featured"><i class="bi bi-filetype-py"></i> Python <span
+                  class="skill-level">Principal</span></div>
+              <div class="skill-item"><i class="bi bi-terminal"></i> Bash</div>
+              <div class="skill-item"><i class="bi bi-file-code"></i> PowerShell</div>
+              <div class="skill-item"><i class="bi bi-robot"></i> Tkinter / GUI</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud e Infraestructura -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category">
+            <div class="skill-cat-header">
+              <i class="bi bi-cloud skill-cat-icon"></i>
+              <h4>Cloud & Networking</h4>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-item"><i class="bi bi-amazon"></i> AWS EC2 / S3</div>
+              <div class="skill-item"><i class="bi bi-hdd-rack"></i> VPS Management</div>
+              <div class="skill-item"><i class="bi bi-wifi"></i> Ubiquiti / MikroTik</div>
+              <div class="skill-item"><i class="bi bi-git"></i> Git / GitHub</div>
+              <div class="skill-item"><i class="bi bi-ticket-detailed"></i> Gestión de Tickets</div>
+              <div class="skill-item"><i class="bi bi-clipboard2-check"></i> ITIL / SLA</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desarrollo -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="skill-category">
+            <div class="skill-cat-header">
+              <i class="bi bi-code-slash skill-cat-icon"></i>
+              <h4>Desarrollo Web</h4>
+            </div>
+            <div class="skill-grid">
+              <div class="skill-item"><i class="bi bi-filetype-html"></i> HTML5 / CSS3</div>
+              <div class="skill-item"><i class="bi bi-filetype-js"></i> JavaScript</div>
+              <div class="skill-item"><i class="bi bi-filetype-php"></i> PHP</div>
+              <div class="skill-item"><i class="bi bi-database"></i> MySQL / PostgreSQL</div>
+              <div class="skill-item"><i class="bi bi-layout-sidebar"></i> Bootstrap 5</div>
+              <div class="skill-item"><i class="bi bi-lightning"></i> FastAPI / Django</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       PROYECTOS
+  ═══════════════════════════════════════════════ -->
+  <section id="proyectos" class="section-padded section-dark">
+    <div class="container">
+      <div class="section-label mono mb-2" data-aos="fade-right">04 / Work</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="100">Proyectos</h2>
+      <p class="section-subtitle" data-aos="fade-right" data-aos-delay="150">Soluciones reales para problemas reales.
+        Cada proyecto nació de una necesidad operativa concreta.</p>
+
+      <div class="row mt-5 g-4">
+
+        <!-- Proyecto 1 -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card featured-project">
+            <div class="project-badge mono">Automatización · Python</div>
+            <h4 class="project-title">Onboarding contactos en agenda</h4>
+            <div class="project-block">
+              <span class="pb-label">Problema</span>
+              <p>El proceso de incorporar contactos en agenda de Google de nuevos usuarios tomaba mucho tiempo: lo
+                hacian de forma manual, uno por uno</p>
+            </div>
+            <div class="project-block">
+              <span class="pb-label">Solución</span>
+              <p>Automatización de Python, el cual convierte archivo .xlsx a CSV, para importar masivamente contactos a
+                Google.</p>
+            </div>
+            <div class="project-result">
+              <i class="bi bi-arrow-down-circle me-1"></i>
+              <strong>40+ min → &lt;10 min</strong> por usuario. 0 errores manuales.
+            </div>
+            <div class="project-stack mt-3">
+              <span>Python</span><span>Tkinter</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github"></i> Ver en GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="project-card">
+            <div class="project-badge mono">Generador QR</div>
+            <h4 class="project-title">Generador de codigos</h4>
+            <div class="project-block">
+              <span class="pb-label">Problema</span>
+              <p>Se perdía mucho tiempo en buscar una app que genere codigos QR partiendo de un link, numero,
+                palabra,etc.</p>
+            </div>
+            <div class="project-block">
+              <span class="pb-label">Solución</span>
+              <p>Sistema web que genera código QR, se coloca texto/link deseado y genera el mismo. Permitiendo descargar
+                dicho QR.</p>
+            </div>
+            <div class="project-result">
+              <i class="bi bi-arrow-down-circle me-1"></i>
+              <strong>Perdida tiempo</strong>. Sistema rápido e intuitivo.
+            </div>
+            <div class="project-stack mt-3">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github"></i> Ver en GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card">
+            <div class="project-badge mono">WordPress - Elementor</div>
+            <h4 class="project-title">Rediseño web</h4>
+            <div class="project-block">
+              <span class="pb-label">Problema</span>
+              <p>Contaba con datos y brochures antiguos, diseño desordenado.</p>
+            </div>
+            <div class="project-block">
+              <span class="pb-label">Solución</span>
+              <p>Se realiza rediseño de la web, actualizando datos, brochures, y ajustes en estilos.</p>
+            </div>
+            <div class="project-result">
+              <i class="bi bi-arrow-down-circle me-1"></i>
+              <strong>Cambios</strong>. Diseño moderno y responsive.
+            </div>
+            <div class="project-stack mt-3">
+              <span>WordPress</span><span>Elementor</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github"></i> Ver en GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 4 -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="project-card">
+            <div class="project-badge mono">Landing Page</div>
+            <h4 class="project-title">Sitio Corporativo</h4>
+            <div class="project-block">
+              <span class="pb-label">Problema</span>
+              <p>Perdida de clientes, por no contar con web para mostrar portfolio a futuros clientes.</p>
+            </div>
+            <div class="project-block">
+              <span class="pb-label">Solución</span>
+              <p>Sitio profesional para DJ con portfolio de sets, agenda de eventos, galeria y seccion de
+                contacto.</p>
+            </div>
+            <div class="project-result">
+              <i class="bi bi-arrow-down-circle me-1"></i>
+              <strong>Landing Page</strong>. Web moderna y responsiva.
+            </div>
+            <div class="project-stack mt-3">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github"></i> Ver en GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+        <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="btn btn-outline-custom">
+          <i class="bi bi-github me-2"></i> Ver todos los repositorios
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CERTIFICACIONES
+  ═══════════════════════════════════════════════ -->
+  <section id="certificaciones" class="section-padded">
+    <div class="container">
+      <div class="section-label mono mb-2" data-aos="fade-right">05 / Credenciales</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="100">Certificaciones</h2>
+
+      <div class="row mt-5 g-4">
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="250">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-laptop"></i></div>
+            <h5>Programacion</h5>
+            <p class="cert-issuer">Técnico Superior en Programación</p>
+            <span class="cert-badge">Titulado</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="150">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-filetype-py"></i></div>
+            <h5>Diplomatura en Python</h5>
+            <p class="cert-issuer">Formación avanzada en automatización y scripting</p>
+            <span class="cert-badge">Completado</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-bug-fill"></i></div>
+            <h5>Tester QA Manual</h5>
+            <p class="cert-issuer">Testing de software, casos de prueba y documentación</p>
+            <span class="cert-badge">Completado</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-google"></i></div>
+            <h5>Google Workspace Admin</h5>
+            <p class="cert-issuer">Google — Certificación Oficial</p>
+            <span class="cert-badge">Completado</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="350">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-graph-up"></i></div>
+            <h5>Desarrollo Web Full Stack</h5>
+            <p class="cert-issuer">HTML, CSS, JS, PHP, MySQL, Bootstrap</p>
+            <span class="cert-badge">Completado</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="350">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="bi bi-robot"></i></div>
+            <h5>IA &amp; Automatización</h5>
+            <p class="cert-issuer">LangChain y LLM, IA Generativa: ChatGPT, Midjourney, n8n Agentes de IA
+            </p>
+            <span class="cert-badge">Completado</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       DIFERENCIAL
+  ═══════════════════════════════════════════════ -->
+  <section class="section-padded section-dark differential-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="section-label mono mb-2">Por qué IT + Python</div>
+          <h2 class="section-title">El perfil que cierra el gap</h2>
+          <p class="about-body mt-3">
+            La mayoría del soporte IT resuelve tickets. Yo también resuelvo tickets — pero además automatizo para que el
+            mismo ticket no vuelva a existir.
+          </p>
+          <p class="about-body">
+            La combinación de conocimiento profundo de infraestructura y capacidad de scripting/automatización es rara y
+            valiosa: entiendo el problema técnico <em>y</em> puedo construir la solución.
+          </p>
+        </div>
+        <div class="col-lg-6 offset-lg-1 mt-5 mt-lg-0" data-aos="fade-left" data-aos-delay="150">
+          <div class="diff-grid">
+            <div class="diff-card" data-aos="fade-up" data-aos-delay="100">
+              <span class="diff-num mono">01</span>
+              <h5>Documentación primero</h5>
+              <p>Cada solución queda documentada. Los equipos no dependen de una sola persona.</p>
+            </div>
+            <div class="diff-card" data-aos="fade-up" data-aos-delay="150">
+              <span class="diff-num mono">02</span>
+              <h5>Automatizar lo repetitivo</h5>
+              <p>Si algo se hace más de 3 veces igual, se automatiza. Sin discusión.</p>
+            </div>
+            <div class="diff-card" data-aos="fade-up" data-aos-delay="200">
+              <span class="diff-num mono">03</span>
+              <h5>Métricas reales</h5>
+              <p>Mido el impacto de lo que hago. Uptime, tiempos de resolución, errores eliminados.</p>
+            </div>
+            <div class="diff-card" data-aos="fade-up" data-aos-delay="250">
+              <span class="diff-num mono">04</span>
+              <h5>Visión de desarrollador</h5>
+              <p>Entiendo el código. Puedo hablar con devs y con usuarios sin traducción.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       CONTACTO / FOOTER
+  ═══════════════════════════════════════════════ -->
+  <section id="contacto" class="contact-section">
+    <div class="container text-center">
+      <div class="section-label mono mb-3" data-aos="fade-up">06 / Contacto</div>
+      <h2 class="contact-title" data-aos="fade-up" data-aos-delay="100">¿Hablamos?</h2>
+      <p class="contact-sub" data-aos="fade-up" data-aos-delay="150">
+        Estoy buscando nuevos desafíos. Si tenés un equipo IT que necesita refuerzo <br class="d-none d-md-block" />o
+        procesos que se puedan automatizar, escribime.
+      </p>
+
+      <div class="contact-links d-flex flex-wrap justify-content-center gap-4 mt-5" data-aos="fade-up"
+        data-aos-delay="200">
+        <a href="mailto:nlopez.prog@gmail.com" class="contact-card">
+          <i class="bi bi-envelope-fill"></i>
+          <div>
+            <span class="cc-label mono">Email</span>
+            <span class="cc-value">nlopez.prog@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/nicolas-lopez-ti/" target="_blank" rel="noopener" class="contact-card">
+          <i class="bi bi-linkedin"></i>
+          <div>
+            <span class="cc-label mono">LinkedIn</span>
+            <span class="cc-value">nicolas-lopez-ti</span>
+          </div>
+        </a>
+        <a href="https://github.com/NLopezDev" target="_blank" rel="noopener" class="contact-card">
+          <i class="bi bi-github"></i>
+          <div>
+            <span class="cc-label mono">GitHub</span>
+            <span class="cc-value">NLopezDev</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="footer-bottom mt-5" data-aos="fade-up" data-aos-delay="300">
+        <p class="mono">
+          <span class="accent">&gt;</span> Nicolas Lopez — Buenos Aires, Argentina <span class="accent">//</span> <span
+            id="footer-year"></span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón back to top -->
+  <button id="back-to-top" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
